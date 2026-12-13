@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#8e5268">
+    <meta name="description" content="A little apology, made with love, just for Shireen.">
+
+    <title>For Shireen ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background decoration -->
+    <div class="background-hearts" aria-hidden="true">
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+    </div>
+
+    <!-- Main application -->
+    <main class="app-container">
+
+        <!-- Welcome section -->
+        <section class="welcome-section" id="home">
+
+            <div class="top-label">
+                A LITTLE SOMETHING FOR YOU
+            </div>
+
+            <div class="heart-icon">
+                ♥
+            </div>
+
+            <p class="greeting">Hey, Shireen...</p>
+
+            <h1>
+                I'm Sorry,<br>
+                <span>My Love.</span>
+            </h1>
+
+            <div class="divider">
+                <span>♥</span>
+            </div>
+
+            <p class="welcome-message">
+                I know words cannot undo everything,
+                but I hope this little creation helps
+                express what my heart has been trying
+                to tell you.
+            </p>
+
+            <p class="dedication">
+                Made with love, just for you.
+            </p>
+
+            <button class="start-button" id="startButton">
+                Open My Heart
+                <span>♡</span>
+            </button>
+
+            <p class="bottom-note">
+                Take your time. There's no pressure. ❤️
+            </p>
+
+        </section>
+
+        <!-- Our memories -->
+        <section class="content-section" id="memories">
+
+            <h2>Our Beautiful Memories</h2>
+
+            <p>
+                Every moment we've shared holds a special
+                place in my heart.
+            </p>
+
+            <div class="photo-gallery" id="photoGallery">
+                <!-- Our photographs will go here -->
+            </div>
+
+        </section>
+
+        <!-- Apology letter -->
+        <section class="content-section" id="apology">
+
+            <h2>A Letter From My Heart</h2>
+
+            <div class="letter-card">
+
+                <p>My dearest Shireen,</p>
+
+                <p>
+                    I want you to know that I am genuinely sorry.
+                    I acknowledge that my actions and words may
+                    have hurt you, and I take responsibility for
+                    my part.
+                </p>
+
+                <p>
+                    You deserve respect, understanding, honesty
+                    and love. I don't want to dismiss your feelings
+                    or make excuses for anything I have done.
+                </p>
+
+                <p>
+                    I want to learn from this, become better and
+                    rebuild the trust that matters so much.
+                </p>
+
+                <p>
+                    I understand that forgiveness takes time.
+                    I will respect your feelings and your space.
+                </p>
+
+                <p class="signature">
+                    With all my heart,<br>
+                    Yours ❤️
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Reasons she is special -->
+        <section class="content-section" id="special">
+
+            <h2>Why You're Special</h2>
+
+            <div class="reasons-container">
+
+                <div class="reason-card">
+                    Your beautiful heart ❤️
+                </div>
+
+                <div class="reason-card">
+                    The happiness you bring into my life
+                </div>
+
+                <div class="reason-card">
+                    The memories we continue to create
+                </div>
+
+                <div class="reason-card">
+                    Simply being you
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Final message -->
+        <section class="content-section final-section" id="final">
+
+            <div class="final-heart">♥</div>
+
+            <h2>One Last Thing...</h2>
+
+            <p>
+                I'm not asking you to forget what happened.
+                I'm asking for the opportunity to show you
+                through my actions that I can do better.
+            </p>
+
+            <h3>You matter to me, Shireen. ❤️</h3>
+
+            <p class="final-note">
+                Whatever you feel, I will respect it.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created with love, just for Shireen ❤️</p>
+    </footer>
+
+    <!-- FULL-SCREEN PHOTO VIEWER -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+
+    <button class="lightbox-close" id="closeLightbox" aria-label="Close viewer">
+        &times;
+    </button>
+
+    <button class="lightbox-nav lightbox-prev" id="prevPhoto" aria-label="Previous photo">
+        &#10094;
+    </button>
+
+    <div class="lightbox-content">
+
+        <img src="" alt="Our special memory" id="lightboxImage">
+
+        <p id="lightboxCaption"></p>
+
+        <div class="lightbox-counter" id="lightboxCounter"></div>
+
+    </div>
+
+    <button class="lightbox-nav lightbox-next" id="nextPhoto" aria-label="Next photo">
+        &#10095;
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
